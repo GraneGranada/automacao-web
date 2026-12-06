@@ -11,12 +11,11 @@ import static io.cucumber.junit.platform.engine.Constants.PLUGIN_PROPERTY_NAME;
 
 @Suite
 @IncludeEngines("cucumber")
-@SelectClasspathResource("ValidarLogin.feature")
-@ConfigurationParameter(key = GLUE_PROPERTY_NAME, value = "tests")
-@ConfigurationParameter(key = FILTER_TAGS_PROPERTY_NAME, value = "@Cadastro")
+@SelectClasspathResource("ValidarPesquisa.feature")
+@ConfigurationParameter(key = GLUE_PROPERTY_NAME, value = "Steps")
+@ConfigurationParameter(key = FILTER_TAGS_PROPERTY_NAME, value = "@Pesquisa")
 @ConfigurationParameter(key = PLUGIN_PROPERTY_NAME, value = "pretty,html:target/report.html")
 
 public class Executa {
 }
-
 
