@@ -5,6 +5,7 @@ import io.github.bonigarcia.wdm.WebDriverManager;
 import org.example.drivers.Drivers;
 import org.junit.Test;
 import org.openqa.selenium.By;
+import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
 
@@ -36,6 +37,15 @@ public class Metodos extends Drivers {
         chromeOptions.addArguments("--start-maximized");
         driver = new ChromeDriver(chromeOptions);
         driver.get("https://demo.automationtesting.in/Register.html");
+    }
+
+    public void scroll(int n1, int n2) {
+        JavascriptExecutor js = (JavascriptExecutor) driver;
+        js.executeScript("window.scrollBy("+n1+","+n2+")");
+    }
+
+    public String lerTexto(By elemento) {
+        return driver.findElement(elemento).getText();
     }
 
     public void fecharNavegador() {
