@@ -23,7 +23,7 @@ public class Metodos extends Drivers {
     }
 
     public void abrirNavegador(String url) {
-        driver.get("https://demo.automationtesting.in/Register.html");
+        driver.get(url);
     }
 
 
@@ -36,7 +36,6 @@ public class Metodos extends Drivers {
         }
         chromeOptions.addArguments("--start-maximized");
         driver = new ChromeDriver(chromeOptions);
-        driver.get("https://demo.automationtesting.in/Register.html");
     }
 
     public void scroll(int n1, int n2) {

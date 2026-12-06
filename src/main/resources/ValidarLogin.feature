@@ -1,12 +1,10 @@
 @testes
-Feature: Cadastro de usuario
+Feature: Compras Netshoes
   Eu como usuario
-  Quero me cadastrar no site de demonstração
-  Para validar minhas informacoes
+  Quero realizar uma pesquisa no site da netshoes
+  Para comprar itens
 
-  @Cadastro
-  Scenario: rio: Cadastro de usuario com sucesso
-    Given que eu acesse o site de demonstração
-    When eu preencher o formulario de cadastro
-    And clicar no botao de submit
-    Then eu devo ver a mensagem de sucesso
+  @Pesquisa
+  Scenario: Pesquisa de item
+    Given que eu acesse o site da "https://www.netshoes.com.br/"
+    When eu pesquisar por um item
